@@ -160,10 +160,8 @@ def _patch_redirect(session):
     Note that this is super dangerous, since technically this is not public API.
     """
     def enforce_http_spec(resp, request):
-        if resp.status_code in (301, 302) and \
-                request.method not in ['GET', 'HEAD']:
-            return False
-        return True
+        """TODO: Implement this function"""
+        pass
 
     redirect_logic = session.resolve_redirects
 
